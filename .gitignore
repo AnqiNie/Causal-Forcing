@@ -1,0 +1,13 @@
+__pycache__
+*.egg-info
+*.log
+
+/assets
+/data
+/outputs
+/weights
+/wan_models
+/external
+
+/playground.ipynb
+/playground.sh

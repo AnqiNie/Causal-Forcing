@@ -1,0 +1,40 @@
+torch==2.10.0
+torchvision==0.25.0
+torchaudio==2.10.0
+torchcodec==0.10
+opencv-python
+diffusers
+transformers
+tokenizers
+accelerate
+tqdm
+imageio
+easydict
+ftfy
+dashscope
+imageio-ffmpeg
+wandb
+omegaconf
+einops
+av
+starlette
+pycocotools
+lmdb
+matplotlib
+sentencepiece
+scikit-image
+dominate
+peft
+librosa
+huggingface_hub
+# open_clip_torch
+# pydantic==2.10.6
+# huggingface_hub[cli]
+# onnx
+# onnxruntime
+# onnxscript
+# onnxconverter_common
+# flask
+# flask-socketio
+# torchao
+# ninja

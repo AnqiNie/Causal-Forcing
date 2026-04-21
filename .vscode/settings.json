@@ -1,0 +1,34 @@
+{
+    "python.defaultInterpreterPath": "/tmp/uv-venv/bin/python",
+    "python-envs.defaultEnvManager": "ms-python.python:venv",
+    "python-envs.defaultPackageManager": "ms-python.python:pip",
+    // Pylance
+    "python.analysis.exclude": [
+        "**/node_modules",
+        "**/__pycache__",
+        "**/.*",
+        "assets/**",
+        "data/**",
+        "outputs/**",
+        "weights/**",
+    ],
+    // Search and Watcher Exclude
+    "search.exclude": {
+        "assets/**": true,
+        "data/**": true,
+        "outputs/**": true,
+        "weights/**": true,
+        ".git/**": true,
+    },
+    "files.watcherExclude": {
+        "assets/**": true,
+        "data/**": true,
+        "outputs/**": true,
+        "weights/**": true,
+        ".git/**": true,
+    },
+    // File Hide
+    "files.exclude": {
+        ".git/**": true,
+    },
+}
